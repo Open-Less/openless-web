@@ -6,27 +6,27 @@
       "Meet OpenLess"
     ],
     "lead": [
-      "OpenLess 面向日常表达，也特别适合与 AI Agent 协作：把复杂口述整理成结构清晰、约束明确的任务。",
+      "OpenLess 面向日常表达，也专为与 AI Agent 协作而生——把复杂口述直接整理成结构清晰、约束明确的任务。",
       "Built for everyday expression and AI Agent collaboration—turn complex speech into structured, constraint-clear tasks."
     ],
     "topics": [
       [
         "workflow",
         "workflow",
-        "先试一句",
-        "How voice input works"
+        "快速上手",
+        "Quick start"
       ],
       [
         "从工具到基础设施",
         "from-tool-to-infrastructure",
-        "记住常用词和语气",
-        "The idea behind OpenLess"
+        "从工具到基础设施",
+        "From tools to infrastructure"
       ],
       [
         "为什么-openless-要开源",
         "why-openless-is-open-source",
-        "看源码要花钱吗？",
-        "Why open source?"
+        "开源、免费与服务选择",
+        "Open source, free, and model choice"
       ]
     ]
   },
@@ -37,8 +37,8 @@
       "Download & install"
     ],
     "lead": [
-      "选择你的设备平台，下载对应安装包并按步骤完成安装。测试版以及需要自行签名的安装包，下文均会明确标注。",
-      "Choose a device to get its installer. Test builds and packages that require personal signing are marked below."
+      "按设备平台获取对应安装包与安装说明。测试版与需要自行签名的包均在下方明确标注。",
+      "Choose your platform for the matching installer and setup notes. Preview builds and self-signed packages are clearly marked."
     ],
     "topics": [
       [
@@ -62,8 +62,8 @@
       "Set up your services"
     ],
     "lead": [
-      "初次使用建议从「传统模式」起步：由 ASR 将语音转写为文字，再由 LLM 整理措辞。也可以跳过这两步，直接配置「多模态模式」或「DeepSeek 大统一」。三种管线任选其一即可跑通。",
-      "Start with Traditional: ASR transcribes your voice, then an optional LLM edits the words. Alternatively, go straight to Multimodal or the DeepSeek suite. You only need one pipeline."
+      "三条识别管线任选其一即可使用：传统模式（ASR + LLM 自由组合，支持本地模型）、多模态模式，或 DeepSeek 大统一。",
+      "Pick any one pipeline to get started: Traditional (mix ASR + LLM, including local models), Multimodal, or the DeepSeek suite."
     ],
     "topics": [
       [
@@ -105,27 +105,27 @@
       "Dictation & editing"
     ],
     "lead": [
-      "不必先打草稿。自然开口，OpenLess 负责去口癖、理改口，并把复杂口述整理成可执行任务或得体书面文字。",
-      "Speak naturally without drafting first. OpenLess cleans up fillers and edits, and structures complex speech into actionable tasks or polished writing."
+      "无需提前打草稿。自然开口，OpenLess 自动去口癖、理改口，并按场景整理成得体书面文字或可执行任务。",
+      "Speak naturally without drafting first. OpenLess cleans up fillers and self-corrections, shaping speech into polished writing or actionable tasks."
     ],
     "topics": [
       [
         "一个具体例子",
         "a-concrete-example",
-        "比如，回一封邮件",
-        "A worked example"
+        "口述如何变成得体文字",
+        "From speech to polished text"
       ],
       [
         "使用场景",
         "use-cases",
-        "还可以用在哪儿？",
-        "Where to use it"
+        "典型使用场景",
+        "Core use cases"
       ],
       [
         "-新增能力",
         "-whats-new",
-        "文字没出现在输入框？",
-        "What’s new in the workflow"
+        "文字未自动填入时",
+        "When direct insertion is blocked"
       ]
     ]
   },
@@ -136,27 +136,27 @@
       "Style packs & dictionary"
     ],
     "lead": [
-      "风格包不仅调节语气，还能围绕 AI Prompt 与构建任务组织结构；结合按应用自动适配与个人词典，逐步融入你的表达方式。",
-      "Style packs tune tone and organize task structure for AI prompts. Combine per-app auto styles with your personal dictionary so every output fits how you write."
+      "风格包不止调节语气，更围绕 AI Prompt 与构建任务组织结构；配合按应用自动适配与个人词典，逐步融入你的表达方式。",
+      "Style packs shape both tone and task structure for AI prompts. Combine per-app auto style with your personal dictionary so every output fits your voice."
     ],
     "topics": [
       [
         "风格包与-marketplace",
         "style-packs--the-marketplace",
-        "保存自己的写作风格",
-        "Style packs and the marketplace"
+        "风格包、社区分享与自动适配",
+        "Style packs, community & auto style"
       ],
       [
         "词典",
         "dictionary",
-        "让人名和术语更准",
-        "Dictionary and hotwords"
+        "个人词典与上下文",
+        "Personal dictionary & context"
       ],
       [
         "提示词处理原则",
         "prompt-handling-principles",
-        "给 AI 写提示词",
-        "Prompt-handling rules"
+        "AI 整理与复杂任务",
+        "Structuring complex AI tasks"
       ]
     ]
   },
@@ -167,8 +167,8 @@
       "Build & architecture"
     ],
     "lead": [
-      "本页提供桌面端源码构建命令、密钥存储说明以及客户端系统架构图。如暂不编译运行，可直接从目录跳转至「系统架构」。",
-      "Run the desktop app with the commands below, or jump to System architecture for the diagrams."
+      "本页提供桌面端源码构建命令、密钥存储说明与客户端系统架构图。只看架构可直接跳至「系统架构」。",
+      "Desktop source build commands, credential storage rules, and client architecture diagrams. Jump straight to System architecture if you are only reading."
     ],
     "topics": [
       [
@@ -198,39 +198,39 @@
       "Status & roadmap"
     ],
     "lead": [
-      "OpenLess 完全开源、应用免费，可自由组合语音识别与 AI 模型（含本地模型）。本页说明平台现状、能力边界与路线图。",
-      "OpenLess is free and open source, with your choice of speech and AI models including local models. See platform status and roadmap below."
+      "OpenLess 完全开源、应用免费，可自由组合语音识别与 AI 模型（含本地模型）。本页说明平台现状、能力差异与后续规划。",
+      "OpenLess is free and open source, with full control over cloud or local speech and AI models. See platform status, modes, and roadmap below."
     ],
     "topics": [
       [
         "项目定位",
         "project-direction",
-        "可以自己选服务吗？",
-        "Project direction"
+        "自由选择语音与模型服务",
+        "Choose your own speech & AI services"
       ],
       [
         "功能现状",
         "status",
-        "我的平台支持什么？",
-        "Feature status"
+        "各平台支持现状",
+        "Platform status"
       ],
       [
         "对比",
         "comparison",
-        "听写和润色有什么区别？",
-        "Comparison"
+        "纯听写、通用润色与结构化任务",
+        "Dictation, polish, and structured tasks"
       ],
       [
         "稳定性冻结",
         "stability-freeze",
-        "现在接受哪些改动？",
-        "Stability freeze"
+        "当前阶段的改动边界",
+        "Stability-first scope"
       ],
       [
         "路线图",
         "roadmap",
-        "还在计划中的功能",
-        "Roadmap"
+        "后续规划与版本核对",
+        "Roadmap & release checks"
       ]
     ]
   },
@@ -241,8 +241,8 @@
       "Vision & what’s next"
     ],
     "lead": [
-      "让言语，重归自然。",
-      "Make speaking feel natural again."
+      "让表达回归自然，把协调的时间还给思考。",
+      "Make speaking feel natural again—and give back the time spent coordinating."
     ],
     "topics": [
       [
@@ -254,8 +254,8 @@
       [
         "voice-input-now",
         "voice-input-now",
-        "全新语音输入现已上线",
-        "New voice input is now available"
+        "现已上线的核心能力",
+        "What’s available now"
       ],
       [
         "product-whats-next",
@@ -272,8 +272,8 @@
       "Contribute & release"
     ],
     "lead": [
-      "无论是修复缺陷、改进跨平台兼容，还是完善文档，所有修改均从 beta 分支发起。请按下方流程完成本地验证并提交 Pull Request。",
-      "Fixing a bug or editing the docs? Start on the beta branch."
+      "缺陷修复、跨平台兼容改进与文档完善均从 beta 分支发起。请按下方流程验证后提交 Pull Request。",
+      "Bug fixes, compatibility improvements, and documentation updates all target the beta branch. Verify locally before opening a Pull Request."
     ],
     "topics": [
       [
