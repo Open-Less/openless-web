@@ -1,35 +1,35 @@
 {
   "from-tool-to-infrastructure": [
-    "<p>许多人对语音输入的印象还停留在“说得快，但改得累”——同事姓名一错再错，行业术语反复手改，给客户和给队友发消息还得人工重写语气。从“能听写的工具”走向<strong>下一代交互的基础设施</strong>，关键不在于识别速度快了几百毫秒，而在于把这些周而复始的手动协调沉淀为默认规则：</p><ul><li><strong>语气沉淀为风格包：</strong>把写邮件、群沟通、写提示词等不同场合的表达方式各自存成风格包，需要时直接切换，不必每次重新调整措辞。</li><li><strong>专有名词沉淀为个人词典：</strong>把同事姓名、项目代号与专业词汇加入词典，往后听写与润色都会优先采用你的标准写法。</li><li><strong>落位沉淀为统一协议：</strong>无论光标停在邮件、聊天窗、笔记还是 AI 对话框，开口后文字直达光标；遇到受限窗口则自动回退到剪贴板，内容不会丢失。</li></ul><p>配置一次之后，交互便会退居幕后——你只负责思考和表达，不再替工具逐字善后。</p>",
-    "<p>Add a colleague’s name to your dictionary or save your email tone as a style pack. You won’t have to make the same edit next time.</p>"
+    "<p>普通语音转文字只解决“说得快”，却常常改得累；从工具走向<strong>基础设施</strong>，关键在于让它逐步贴合你的表达方式，把重复协调沉淀为默认规则：</p><ul><li><strong>风格包与按应用自动适配：</strong>为不同应用或类别绑定风格——聊天保持自然语气，邮件整理得体正式，与 AI Agent 协作时自动输出目标、问题与约束清晰的结构化 Prompt。</li><li><strong>个人词典与历史习惯：</strong>沉淀常用人名、项目名与专业术语，结合历史习惯让每次开口更接近你想要的结果。</li><li><strong>直达目标输入框：</strong>无论邮件、聊天窗还是 Agent 输入框，结果直接写入光标位置；遇到受限窗口则自动存入剪贴板，内容不丢失。</li></ul>",
+    "<p>Moving from a tool to <strong>infrastructure</strong> means adapting quietly to how you work:</p><ul><li><strong>Style packs &amp; per-app auto style:</strong> Stay natural in chat, formal in email, and output structured, constraint-clear prompts automatically inside AI Agents.</li><li><strong>Personal dictionary &amp; habits:</strong> Save names, projects, and domain terms so outputs consistently match your vocabulary.</li><li><strong>Direct insertion:</strong> Results land at your cursor across apps, falling back safely to the clipboard when a window blocks direct input.</li></ul>"
   ],
   "why-openless-is-open-source": [
-    "<p>不用。OpenLess 是一款免费开源的软件，全部源代码公开可查，你可以随时阅读、审计，也可以拉到本地自行编译。</p><p>我们认为，当语音逐步成为日常写作与 AI 协作的下一代交互入口，它理应保持透明、本地优先且不绑定任何单一厂商。OpenLess 不向用户收取软件订阅费，也允许你自由接入自己的云端语音或语言模型服务；若使用了收费的云服务，相关费用由对应服务商直接按规则收取。</p>",
-    "<p>OpenLess is free and open source. You can build it yourself. A cloud provider may charge for its own service.</p>"
+    "<p>不用。OpenLess 完全开源、应用免费，全部源代码公开可查，你可以自由使用、审计或自行编译。</p><p>我们相信输入基础设施应当由用户掌控，能够自然融入自己的工作流。你可以按需自由选择和组合语音识别服务与 AI 模型，也支持使用支持的本地模型。OpenLess 应用本身不收取订阅费；如接入第三方云端语音或模型服务，相关调用费用由对应服务商单独收取。</p>",
+    "<p>OpenLess is completely free and open source—inspect the code, build it yourself, and fit it into your own workflow.</p><p>Choose and combine the speech recognition services and AI models you prefer, or run supported local models. The OpenLess app charges no subscription fee; third-party cloud providers may bill separately for their services.</p>"
   ],
   "a-concrete-example": [
     "<p>口语与书面语本就遵循不同的规律。开口说话时，人难免会停顿、补充、改口，带出松散的过渡词；而发出去的文字则讲求清晰、得体、有分寸。在 OpenLess 所代表的下一代交互里，你不需要先在心里把句子雕琢成书面稿再开口，只需直接把意思说明白。</p><p>例如，你需要回复一封方案确认邮件，整体认可但希望交付顺延两周。此时把光标放进回复框，像日常沟通一样直接说出口即可：</p><p><strong>你说：</strong>“方案没问题，就是时间有点赶，能不能晚两周？”</p><p><strong>写成邮件：</strong>“我们认可这个方案。交付时间可以推迟两周吗？”</p><p>核心意图完整保留，口语里的毛边与急促被自然抹平。如果你切换到更轻松的聊天风格，同一句口述则会以简洁随和的方式呈现——最终的语气和格式，完全取决于当前所选的风格包。</p>",
     "<p><strong>You say:</strong> “The plan looks good, but it’s a bit tight. Can we get two more weeks?”</p><p><strong>As an email:</strong> “The plan looks good to us. Could we extend the deadline by two weeks?”</p>"
   ],
   "use-cases": [
-    "<p>只要光标能够停驻的文本输入区域，几乎都可以用 OpenLess 完成表达。不同场景下，掌握一点简单的开口方式，效果会格外明显：</p><ul><li><strong>工作消息：</strong>直接说清三个要素——谁负责、做什么、何时完成。群聊中的日常同步大多三言两语，开口说出来比反复打字删改利落得多。</li><li><strong>AI 对话：</strong>这是语音交互最能发挥优势的场景。开口时先交代任务目标，再补充背景与限制条件，例如“帮我写一封不超过三段的跟进邮件，语气客气但明确截止日期”。口述能轻松承载更完整的上下文，往往比键盘简短输入得到更高质量的 AI 回复。</li><li><strong>个人笔记：</strong>点开笔记的空白行，直接说出刚浮现的想法。灵感转瞬即逝，先以说话的速度完整留存下来，事后再按需整理。</li></ul>",
-    "<ul><li><strong>Work messages:</strong> Say who needs to do what and by when.</li><li><strong>AI chats:</strong> Give the task first, then the constraint: “Draft a follow-up email in three paragraphs or less.”</li><li><strong>Notes:</strong> Place the cursor on a blank line and capture the thought before it slips away.</li></ul>"
+    "<p>只要光标能停驻的输入框都能使用 OpenLess，以下三类场景收益最明显：</p><ul><li><strong>与 AI Agent 协作（核心优势）：</strong>不必提前构思怎么写 Prompt。自然说出背景、目标、问题、预期效果与限制条件，支持最长 1 小时录音；听写途中可随时截图、复制报错与链接、引用文件，系统会按语境自动放到对应位置；第一段在后台处理时还能直接开启下一段补充，结果按顺序输出。</li><li><strong>日常消息与正式邮件：</strong>按应用自动切换风格——群聊保持简洁自然，邮件整理成得体书面语，也能用母语直说并实时翻译。</li><li><strong>个人笔记与灵感记录：</strong>点开空白行直接开口，把零散想法完整留存下来。</li></ul>",
+    "<ul><li><strong>AI Agent collaboration (core strength):</strong> No prompt drafting needed. Speak context, goals, issues, expectations, and constraints—up to 1 hour per recording. Snap screenshots, copy errors or links, and reference files mid-speech so each lands in place, then chain follow-up segments without waiting.</li><li><strong>Chat &amp; formal email:</strong> Auto-switch styles per app—natural in chat, polished in email, or spoken natively with live translation.</li><li><strong>Notes:</strong> Place the cursor on a blank line and capture ideas before they fade.</li></ul>"
   ],
   "-whats-new": [
     "<p>部分应用程序出于自身安全策略或系统权限限制，不允许外部工具直接向输入框写入文本。遇到这种情况时，不必担心刚才的口述内容丢失：OpenLess 会自动将整理完毕的结果写入系统剪贴板。你只需直接按下粘贴快捷键，文字便会原样填入当前输入框。</p>",
     "<p>Some apps block direct insertion. OpenLess copies the result to your clipboard so you can paste it instead.</p>"
   ],
   "style-packs--the-marketplace": [
-    "<p>同一件事，对客户需要克制周全，对同事讲究直截了当，记在笔记里则追求随性真实。与其每次输入后手动改写语气，不如把不同场合的表达规则固定下来，让交互主动贴合你的习惯。</p><p><strong>具体做法：</strong>打开应用中的「风格」页面，分别为不同场景创建风格包（例如一个用于正式客户邮件，一个用于团队内部沟通），写明期望的语气与格式要求；日常使用时按需一键切换。你也可以前往内置的风格市场浏览、下载社区分享的现成风格包，或将自己打磨顺手的风格包发布分享出去。</p><p><strong>建议这样测试效果：</strong>拿同一句话分别在两个风格包下各说一次——“交付时间能不能晚两周？”用于客户邮件的风格，会自然保留礼貌称呼与完整句式；用于团队聊天的风格，则只保留干净利落的请求本身。把两份结果放在一起对照，确认合乎心意后，再设为常用风格。</p>",
-    "<p>Save one style for client emails and another for team chat. Switch between them in Styles, or find and share packs in the marketplace.</p><p>Try the same request in two packs: “Can we move delivery back two weeks?” For a customer email, keep a greeting and full sentences; for team chat, keep just the request. Compare the results before choosing your default.</p>"
+    "<p>同一段口述，可以根据不同需求整理成不同表达。OpenLess 的风格包不仅能调节语气，更能围绕 <strong>AI Prompt 与构建任务</strong> 组织内容结构，帮你把目标、问题与限制清楚地交代给 Agent。</p><p><strong>内置、自定义与社区分享：</strong>你可以直接使用内置风格，也可以自定义专属风格包、分享给他人，或在风格市场安装社区分享的风格包。</p><p><strong>按应用自动适配：</strong>为不同应用或应用类别绑定风格后，OpenLess 会根据当前前台应用自动切换——聊天保留自然语气，邮件使用正式表达，切到 AI Agent 或编辑器时自动输出结构清晰、包含约束的 Prompt。</p>",
+    "<p>Turn the same spoken thought into the format each task needs. Style packs do more than change tone—they organize <strong>AI prompts and build tasks</strong> around clear goals, issues, and constraints.</p><p>Use built-in styles, create and share custom packs, or install community packs from the marketplace. Bind styles to specific apps or categories so OpenLess automatically stays casual in chat, formal in email, and structured inside AI Agents.</p>"
   ],
   "dictionary": [
     "<p>人名、产品名、项目代号与行业术语往往不在通用语音模型的常见词表中，是最容易反复识别出错的地方。解决这类问题的具体方法是：打开「词典」，将正确的拼写或写法加入个人词典，往后识别与润色都会优先向词典看齐。</p><p>开启「词汇学习」后，当你手动修改了 OpenLess 刚输出的某个错词，它会弹出确认提示，询问你是否记住这次修正。是否写入词典始终由你决定，应用不会在未经同意的情况下静默学习。</p><h3 id=\"光标上下文可选macos--windows--android\">光标附近的文字有什么用？</h3><p>汉语中同音词众多，单靠短促的发音有时难以区分准确用字。启用「光标上下文」后，OpenLess 会参考光标周围已有的文字作为语境线索，从而更准确地分辨同音词。该功能为可选开关，在支持的平台（macOS、Windows、Android）上可按需手动开启。</p><p><strong>遇到输出不理想时，请按这两步定位原因：</strong>如果是人名或专有词反复写错，优先补充个人词典；如果字词准确无误，只是语气偏硬或结构不够贴合，则去调整风格包。将“词准不准”与“语气对不对”分开测试，能最快判断是哪一环起了作用。</p>",
     "<p>If a name keeps coming out wrong, add its spelling to your dictionary. With vocabulary learning on, OpenLess asks before saving a correction.</p><h3 id=\"cursor-context-opt-in-macos--windows--android\">Why use nearby text?</h3><p>It helps OpenLess tell similar-sounding words apart. You can turn it on where supported.</p><p>If a name keeps coming out wrong, change the dictionary. If the spelling is right but the tone feels too stiff, change the style pack. Test them separately to see which one helps.</p>"
   ],
   "prompt-handling-principles": [
-    "<p>在 AI 时代，向模型清晰交代背景、目标与约束条件，往往比写一段普通消息更费精力——而这正是下一代语音交互最擅长的事情。</p><p><strong>具体用法：</strong>切换到「提示词模式」后，直接对着麦克风自由口述你的诉求：你希望 AI 扮演什么角色、完成什么任务、必须遵守哪些格式或字数限制，即使说话顺序有些散乱也无妨。OpenLess 会自动梳理你的口语，提炼成一段结构清晰、约束明确的指令填入输入框，再由你核对并发送给 AI。请注意，OpenLess 只负责整理你的提示词，不会越俎代庖替 AI 直接作答。</p>",
-    "<p>Say what you want the AI to do and any rules it should follow. Prompt mode turns your words into an instruction you can send.</p>"
+    "<p>与普通语音转文字或通用润色不同，OpenLess 针对复杂 AI Prompt 和构建任务做了专门优化，帮你把复杂口述直接整理成 AI Agent 可执行的任务描述。</p><p><strong>推荐用法：</strong>无需提前写草稿，直接说出背景、目标、现状问题、预期效果与限制条件；即使边说边补充、中途改口，也会自动去口癖并理清逻辑。支持最长 <strong>1 小时</strong>长录音，适合长篇需求说明。</p><p>听写过程中可以随时截图、复制报错或链接、引用文件，系统会结合口述内容与采集时机把素材放到对应位置；处理期间也可连续补充下一段，按顺序写入目标输入框。OpenLess 只负责整理并传递你的任务，不会替 Agent 作答。</p>",
+    "<p>Unlike plain speech-to-text or generic polish, OpenLess is built to organize complex spoken thoughts into executable AI Agent tasks.</p><p>Speak context, goals, issues, expected behavior, and constraints naturally—even with mid-way additions or self-corrections—with recordings up to <strong>1 hour</strong>. Capture screenshots, errors, links, or file references as you speak so each lands in context, and chain follow-ups without waiting. OpenLess structures your brief and leaves execution to your Agent.</p>"
   ],
   "build-from-source-developers": [
     "<p>请先在本地安装项目要求版本的 Rust、Node.js，以及当前操作系统对应的 Tauri 编译依赖。环境就绪后，在仓库根目录依次执行以下命令启动桌面开发版：</p><pre><code>cd openless-all/app\nnpm ci\nnpm run tauri dev</code></pre><p>以上命令适用于桌面端 Tauri 客户端（macOS / Windows）。如需构建 Linux 原生端或各移动端（Android / iOS / HarmonyOS），请参阅<a href=\"@repo/openless-all/README.zh.md\">平台构建指南</a>获取完整依赖与构建命令。</p><p><strong>启动后的验证建议：</strong>客户端拉起后，先在一个空白输入框中试录一句话，确认录音转写与光标插入两条核心链路均工作正常，再着手代码改动。若你当前仅需阅读源码而无须本地运行，可直接从下方的系统架构图定位目标平台宿主，再沿着数据流向下追踪共享后端逻辑。</p>",
@@ -40,16 +40,16 @@
     "<p>Use your own key for cloud services. The desktop app keeps it in your system’s credential store, outside the source code.</p>"
   ],
   "project-direction": [
-    "<p>可以，而且这是 OpenLess 的核心设计原则之一。我们把 OpenLess 定位为开放的下一代语音交互层，而不是绑定某家闭源模型的订阅工具：语音识别用哪家、文字润色配哪家，完全由你依照准确率、延迟、隐私要求与成本自行决定，也支持跨平台自由组合。相关服务的计费标准与额度规则，均以你选定的服务商为准。</p>",
-    "<p>Yes. You can choose the service for speech recognition and the one that edits your text.</p>"
+    "<p>可以。工具由用户选择和掌控，是 OpenLess 的核心原则。你可以按自己的需求自由选择和组合语音识别服务与 AI 模型，也可以选择支持的本地模型，将 OpenLess 无缝融入自己的工作流。</p><p>OpenLess 应用完全免费且开源；如选择第三方云端语音或模型服务，相关费用由对应服务商单独收取。</p>",
+    "<p>Yes. OpenLess puts the tool under your control: freely choose and combine speech recognition services and AI models, or use supported local models to fit your workflow. The app is free and open source; third-party cloud services may charge separately.</p>"
   ],
   "status": [
     "<p>各平台的分发成熟度当前有所区别：macOS、Windows 与 Android 已提供开箱可用的正式版安装包；Linux、iOS 与 HarmonyOS 同样具备官方构建，但受限于平台签名规范与适配节奏，安装前提各不相同（例如需要开启测试版、自行签名或通过开发工具安装）。</p><p>请前往<a href=\"#平台支持\">下载页</a>核对每个平台最新的文件格式、系统版本要求、签名说明与发布来源。</p>",
     "<p>Mac, Windows, and Android have stable installers. Linux, iOS, and HarmonyOS have official builds with different installation requirements. The <a href=\"#platform-support\">download guide</a> lists files, signing requirements, and release sources.</p>"
   ],
   "comparison": [
-    "<p>简而言之，听写追求“如实记录”，润色追求“得体成文”。</p><p>开启纯听写时，OpenLess 会把你说出口的话原原本本转成文字，适合需要保留口语原貌的速记场景；开启润色后，它会依照当前选定的风格包去除冗余、修正口误并调整语态。同一句口述请求，既可以输出为群聊里的简短消息，也可以整理为一封正式严谨的商务邮件，具体效果随时可通过切换风格控制。</p>",
-    "<p>Dictation writes down what you say. Editing adjusts the wording to your chosen style, such as a chat message or a formal email.</p>"
+    "<p>三者面向不同需求，可按场景自由选用：</p><ul><li><strong>纯听写：</strong>如实记录口述内容，适合需要保留原话的速记场景。</li><li><strong>通用润色：</strong>去掉口癖、理顺改口并调整语气，适合聊天、邮件与笔记。</li><li><strong>结构化任务整理（面向 AI Agent）：</strong>针对复杂 AI Prompt 与构建任务，把口述整理成目标、问题、预期效果与限制条件清晰的执行指令，并与听写中收集的截图、报错和文件按位置对齐。</li></ul>",
+    "<ul><li><strong>Plain dictation:</strong> Transcribes speech verbatim.</li><li><strong>General polish:</strong> Cleans up fillers, handles self-corrections, and matches tone for chat, email, or notes.</li><li><strong>Structured task mode (for AI Agents):</strong> Organizes complex speech into goals, issues, expected outcomes, and constraints—aligned with any screenshots, errors, or files collected mid-dictation.</li></ul>"
   ],
   "stability-freeze": [
     "<p>作为一款高频使用的交互工具，稳定可靠远胜于仓促堆砌新特性。项目现阶段处于稳定性优先周期，主要接纳缺陷修复、跨平台兼容性改进、测试完善以及文档优化类提交。</p><p>如果你计划实现全新的产品功能，请在动手编写代码前先查阅仓库内的贡献说明，了解当前阶段的变更边界与评审原则，避免投入不必要的返工。</p>",
@@ -119,7 +119,7 @@
         "poster": "openless-vision-cover.jpg",
         "caption": "功能预热影片"
       },
-      "<ol><li><strong>听写时插入内容。</strong> 支持在听写过程中插入截图、剪贴板内容和文件引用。</li><li><strong>处理口述反悔。</strong> 更新内置风格包。口述时临时改口，输出会按更正后的意思整理。</li><li><strong>完善长截图原文与剪贴板。</strong></li><li><strong>用 Shift 切换翻译。</strong></li><li><strong>识别输入场景。</strong> OpenLess 会识别当前应用和浏览器中的输入场景。例如，在浏览器地址栏说「我要访问 DeepSeek 官网」，它会输入官网地址并按下回车，打开网站。</li></ol>"
+      "<ol><li><strong>完善长截图原文与剪贴板处理。</strong> 进一步提升长图与复杂剪贴板内容的提取与排版准确度。</li><li><strong>用 Shift 切换翻译。</strong> 更顺手地在原语言与目标语言之间即时切换。</li><li><strong>识别输入场景。</strong> 识别当前应用与浏览器中的细分输入场景，例如在浏览器地址栏说「我要访问 DeepSeek 官网」，自动输入地址并回车打开。</li></ol>"
     ],
     [
       {
@@ -128,39 +128,69 @@
         "poster": "openless-vision-cover.jpg",
         "caption": "Upcoming features teaser"
       },
-      "<ol><li><strong>Add content while dictating.</strong> Insert screenshots, clipboard content, and file references during dictation.</li><li><strong>Handle spoken corrections.</strong> Updated built-in style packs follow your corrected wording when you change your mind mid-sentence.</li><li><strong>Improve how OpenLess handles text from long screenshots and clipboard content.</strong></li><li><strong>Toggle translation with Shift.</strong></li><li><strong>Recognize where you’re typing.</strong> OpenLess detects the active app and the input context in your browser. For example, say “I want to visit the DeepSeek website” in the browser’s address bar. OpenLess enters the website address and presses Enter to open it.</li></ol>"
+      "<ol><li><strong>Enhanced long-screenshot and clipboard handling.</strong> Higher accuracy for long captures and complex clipboard content.</li><li><strong>Toggle translation with Shift.</strong> Switch seamlessly between native input and live translation.</li><li><strong>Input-context awareness.</strong> Recognize specific fields such as browser address bars—say “open the DeepSeek website” to enter the URL and go directly there.</li></ol>"
     ]
   ],
   "voice-input-now": [
     [
-      "<p><strong>连续输入，后台处理。</strong> 支持连续 10～20 段语音输入、最长一小时的后台处理（取决于服务商和网络状况）。我们会尽量保证实时转写与异步回填的稳定性。长语音在后台处理时，你可以继续听写或操作。</p>",
+      "<p><strong>AI 整理与复杂任务。</strong> 不用提前构思 Prompt，自然说出背景、目标、问题、预期与约束——即便边说边改口，也能整理成可直接交给 AI Agent 的结构化任务。后处理针对 Prompt 优化，1× 原速最快 0.2～0.3 秒出字，并支持最长 1 小时录音。</p>",
+      {
+        "type": "video",
+        "src": "prompt-understanding.mp4",
+        "poster": "prompt-understanding-poster.jpg",
+        "caption": "复杂口述整理与语义纠错演示"
+      },
+      "<p><strong>听写素材，说到哪放到哪。</strong> 听写途中随时截图、复制报错文字或链接、引用文件，随口述一起交给目标输入框中的 Agent。OpenLess 会结合口述内容、采集时机与上下文，将每份素材自动放在对应位置。</p>",
+      {
+        "type": "video",
+        "src": "dictation-assets.mp4",
+        "poster": "dictation-assets-poster.jpg",
+        "caption": "边说边收集素材并按位置自动插入演示"
+      },
+      "<p><strong>连续录入，后台处理不等待。</strong> 第一段语音结束后即进入后台处理，无需等待第一个胶囊转录完成，可立刻开启下一段补充刚想到的限制或细节；后台持续处理，结果按顺序输出。</p>",
       {
         "type": "video",
         "src": "continuous-voice-input.mp4",
-        "caption": "连续语音输入演示"
+        "poster": "continuous-voice-input-poster.jpg",
+        "caption": "连续语音录入与按序回填演示"
       },
-      "<p><strong>按应用适配，自动切换风格包。</strong> OpenLess 根据当前应用适配输入方式，并按应用或应用分类匹配风格包。聊天、写邮件、记笔记和编程时，输出会贴合当前场景。后台任务完成后，OpenLess 会返回原来的应用和输入位置，回填结果。</p>",
+      "<p><strong>按应用自动适配风格包。</strong> 为不同应用或类别设置风格：聊天自然、邮件正式，与 AI Agent 协作时自动输出结构清晰、带约束的 Prompt。处理期间切走窗口也不影响，完成后自动回到原光标位置回填。</p>",
       {
         "type": "video",
         "src": "app-aware-voice-input.mp4",
-        "caption": "跨应用风格切换与回填演示"
-      },
-      "<p><strong>更长、更智能、更懂场景的语音输入，这就是 OpenLess。</strong></p>"
+        "poster": "app-aware-voice-input-poster.jpg",
+        "caption": "按应用自动切换风格与回填演示"
+      }
     ],
     [
-      "<p><strong>Keep dictating while OpenLess works in the background.</strong> Record 10–20 segments in succession, and process recordings up to an hour long in the background (depending on your service provider and network conditions). We aim to keep live transcription and asynchronous text insertion stable. You can keep dictating or working while OpenLess processes earlier audio and inserts the results when they’re ready.</p>",
+      "<p><strong>AI structuring for complex tasks.</strong> Speak context, goals, issues, expectations, and constraints naturally—even with mid-sentence self-corrections—and get a structured task ready for an AI Agent. Post-processing reaches 0.2–0.3s at 1× speed and supports recordings up to 1 hour.</p>",
+      {
+        "type": "video",
+        "src": "prompt-understanding.mp4",
+        "poster": "prompt-understanding-poster.jpg",
+        "caption": "Complex prompt structuring and self-correction demo"
+      },
+      "<p><strong>Dictation assets placed in context.</strong> Capture screenshots, copy error messages or links, and reference files while dictating. OpenLess places each asset right where you mentioned it inside the Agent input.</p>",
+      {
+        "type": "video",
+        "src": "dictation-assets.mp4",
+        "poster": "dictation-assets-poster.jpg",
+        "caption": "Live asset collection placed automatically in context"
+      },
+      "<p><strong>Continuous input with background queuing.</strong> Finished segments process in the background while you immediately record the next follow-up—results land in order without interrupting your flow.</p>",
       {
         "type": "video",
         "src": "continuous-voice-input.mp4",
-        "caption": "Continuous dictation demo"
+        "poster": "continuous-voice-input-poster.jpg",
+        "caption": "Continuous dictation and ordered insertion demo"
       },
-      "<p><strong>Input and style packs that adapt to each app.</strong> OpenLess adapts how it enters text and automatically switches style packs based on the active app or its category. Your output fits the context, whether you’re chatting, writing email, taking notes, or coding. When processing finishes, OpenLess returns to the original app and inserts the result where you started.</p>",
+      "<p><strong>Per-app automatic style switching.</strong> Stay natural in chat, formal in email, and structured with clear constraints inside AI Agents. Even if you switch windows, background results return to the original cursor.</p>",
       {
         "type": "video",
         "src": "app-aware-voice-input.mp4",
-        "caption": "App-aware style switching and text insertion demo"
-      },
-      "<p><strong>Longer, smarter voice input that understands where you’re working. That’s OpenLess.</strong></p>"
+        "poster": "app-aware-voice-input-poster.jpg",
+        "caption": "App-aware style switching and insertion demo"
+      }
     ]
   ]
 }

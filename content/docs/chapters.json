@@ -6,8 +6,8 @@
       "Meet OpenLess"
     ],
     "lead": [
-      "OpenLess 面向的不是更快的打字，而是下一代交互：让自然的说话直接成为书面表达与 AI 协作的起点。想亲身体验，随手打开一封邮件草稿即可开始。",
-      "To try voice input, open an email draft."
+      "OpenLess 面向日常表达，也特别适合与 AI Agent 协作：把复杂口述整理成结构清晰、约束明确的任务。",
+      "Built for everyday expression and AI Agent collaboration—turn complex speech into structured, constraint-clear tasks."
     ],
     "topics": [
       [
@@ -105,8 +105,8 @@
       "Dictation & editing"
     ],
     "lead": [
-      "下一代交互的核心，是让工具适应人的表达，而不是让人迁就键盘。说话前不必先打腹稿，直接说出想法，由 OpenLess 整理成得体的书面文字。",
-      "Start with what you’d say out loud. Here’s how it can read in an email."
+      "不必先打草稿。自然开口，OpenLess 负责去口癖、理改口，并把复杂口述整理成可执行任务或得体书面文字。",
+      "Speak naturally without drafting first. OpenLess cleans up fillers and edits, and structures complex speech into actionable tasks or polished writing."
     ],
     "topics": [
       [
@@ -136,8 +136,8 @@
       "Style packs & dictionary"
     ],
     "lead": [
-      "真正的下一代交互应当懂得你的表达习惯：人名和术语总被听错，就交给个人词典；需要切换不同场合的语气与结构，就交给风格包。",
-      "For misheard names, use the dictionary. For a different tone, switch style packs."
+      "风格包不仅调节语气，还能围绕 AI Prompt 与构建任务组织结构；结合按应用自动适配与个人词典，逐步融入你的表达方式。",
+      "Style packs tune tone and organize task structure for AI prompts. Combine per-app auto styles with your personal dictionary so every output fits how you write."
     ],
     "topics": [
       [
@@ -198,8 +198,8 @@
       "Status & roadmap"
     ],
     "lead": [
-      "OpenLess 致力于打造开放、可自选服务的下一代语音交互层。本页如实说明当前已可用的平台与能力、迭代原则以及仍在规划中的方向。",
-      "What can you use today, and what’s still in the works?"
+      "OpenLess 完全开源、应用免费，可自由组合语音识别与 AI 模型（含本地模型）。本页说明平台现状、能力边界与路线图。",
+      "OpenLess is free and open source, with your choice of speech and AI models including local models. See platform status and roadmap below."
     ],
     "topics": [
       [

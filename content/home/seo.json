@@ -1,27 +1,27 @@
 {
   "zh": [
-    "OpenLess - 免费开源 AI 语音输入工具 | macOS 与 Windows",
-    "OpenLess 是免费的开源 AI 语音输入工具。按快捷键说话，即可将语音转成文字，并按需使用 AI 润色、个人词典、风格包和翻译。",
+    "OpenLess - 免费开源 AI 语音输入与 Agent 任务整理工具 | macOS 与 Windows",
+    "OpenLess 是完全开源、免费的 AI 语音输入应用，面向日常表达，也专为与 AI Agent 协作而生。支持复杂口述结构化、边听写边收集素材、连续录入、按应用自动切换风格及本地模型。",
     "zh_CN"
   ],
   "zh-hant": [
-    "OpenLess - 免費開源 AI 語音輸入工具 | macOS 與 Windows",
-    "OpenLess 是免費的開源 AI 語音輸入工具。按快捷鍵說話，即可將語音轉成文字，並視需要使用 AI 潤飾、個人詞典、風格包和翻譯。",
+    "OpenLess - 免費開源 AI 語音輸入與 Agent 任務整理工具 | macOS 與 Windows",
+    "OpenLess 是完全開源、免費的 AI 語音輸入應用，面向日常表達，也專為與 AI Agent 協作而生。支援複雜口述結構化、邊聽寫邊收集素材、連續錄入、按應用自動切換風格與本地模型。",
     "zh_TW"
   ],
   "en": [
-    "OpenLess - Free, Open-Source AI Voice Input for Mac & Windows",
-    "OpenLess is a free, open-source AI voice input app. Press a shortcut to turn speech into text, then use AI editing, a personal dictionary, style packs, or translation.",
+    "OpenLess - Free, Open-Source AI Voice Input for Everyday & AI Agents",
+    "OpenLess is a free, open-source AI voice input app built for everyday expression and AI Agent collaboration. Turn complex speech into structured tasks, attach assets in context, dictate continuously, and choose cloud or local models.",
     "en_US"
   ],
   "ja": [
-    "OpenLess - 無料・オープンソースのAI音声入力 | macOS・Windows",
-    "OpenLessは無料で使えるオープンソースのAI音声入力アプリです。ショートカットキーで話し始め、文字起こしやAIによる文章の調整、個人辞書、スタイルパック、翻訳が使えます。",
+    "OpenLess - 無料・オープンソースのAI音声入力＆Agentタスク整理 | macOS・Windows",
+    "日常の表現から AI Agent との協働まで支える無料・オープンソースのAI音声入力アプリ。複雑な口述の構造化、話しながらの素材自動配置、連続入力、アプリ別自動スタイル、ローカルモデルに対応。",
     "ja_JP"
   ],
   "ko": [
-    "OpenLess - 무료 오픈소스 AI 음성 입력 | macOS 및 Windows",
-    "OpenLess는 무료 오픈소스 AI 음성 입력 앱입니다. 단축키를 누르고 말하면 음성이 텍스트로 바뀌고, AI 문장 다듬기, 개인 사전, 스타일 팩, 번역을 사용할 수 있습니다.",
+    "OpenLess - 일상 표현과 AI Agent 협업을 위한 무료 오픈소스 AI 음성 입력",
+    "일상 표현과 AI Agent 협업에 최적화된 무료 오픈소스 AI 음성 입력 앱. 복잡한 구술 구조화, 받아쓰기 자료 자동 배치, 연속 입력, 앱별 자동 스타일, 로컬 모델을 지원합니다.",
     "ko_KR"
   ]
 }
