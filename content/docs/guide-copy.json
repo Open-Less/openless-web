@@ -140,26 +140,33 @@
         "poster": "prompt-understanding-poster.jpg",
         "caption": "复杂口述整理与语义纠错演示"
       },
-      "<p><strong>听写素材，说到哪放到哪。</strong> 听写途中随时截图、复制报错文字与链接、引用文件，随口述一起交给目标输入框中的 Agent。系统结合口述内容、采集时机与上下文，自动把每份素材放在对应位置。</p>",
+      "<p><strong>连续输入与自动插入素材。</strong> 第一段语音结束后即进入后台整理，不等第一个胶囊转录完成就能开启下一段补充限制或细节；听写途中随时截图、复制报错文字与链接、引用文件，系统结合口述内容、采集时机与上下文，自动把每份素材放在对应位置并按顺序输出。</p>",
       {
         "type": "video",
-        "src": "dictation-assets.mp4",
-        "poster": "dictation-assets-poster.jpg",
-        "caption": "边说边收集素材并按上下文自动归位演示"
+        "src": "continuous-dictation-assets.mp4",
+        "poster": "continuous-dictation-assets-poster.jpg",
+        "caption": "连续输入与自动插入素材演示"
       },
-      "<p><strong>连续录入，后台处理不等待。</strong> 第一段语音结束后即进入后台整理，不等第一个胶囊转录完成就能开启下一段补充限制或细节；后台持续处理，结果按顺序输出到目标输入框。</p>",
-      {
-        "type": "video",
-        "src": "continuous-voice-input.mp4",
-        "poster": "continuous-voice-input-poster.jpg",
-        "caption": "连续语音录入与按顺序输出演示"
-      },
-      "<p><strong>按应用自动适配风格包。</strong> 为不同应用或类别绑定风格——聊天自然、邮件正式，切到 AI Agent 时自动输出结构清晰、包含约束的 Prompt。处理期间切走窗口也不影响，完成后依然精准回填到原光标位置。</p>",
+      "<p><strong>自动切换风格。</strong> 为不同应用或类别绑定风格——聊天自然、邮件正式，切到 AI Agent 时自动输出结构清晰、包含约束的 Prompt。处理期间切走窗口也不影响，完成后依然精准回填到原光标位置。</p>",
       {
         "type": "video",
         "src": "app-aware-voice-input.mp4",
         "poster": "app-aware-voice-input-poster.jpg",
         "caption": "按应用自动切换风格与原位回填演示"
+      },
+      "<p><strong>让听写更顺手。</strong> 结合日常使用习惯与快捷交互，减少重复操作，让每一次开口都更自然流畅。</p>",
+      {
+        "type": "video",
+        "src": "easier-dictation.mp4",
+        "poster": "easier-dictation-poster.jpg",
+        "caption": "让听写更顺手功能演示"
+      },
+      "<p><strong>长按选中文字，原地润色。</strong> 选中已有文本后长按快捷键并说出修改要求，OpenLess 会结合选中内容原地完成润色或改写，无需来回复制粘贴。</p>",
+      {
+        "type": "video",
+        "src": "shortcut-polish.mp4",
+        "poster": "shortcut-polish-poster.jpg",
+        "caption": "长按选中文字原地润色与快捷键教程"
       }
     ],
     [
@@ -170,26 +177,33 @@
         "poster": "prompt-understanding-poster.jpg",
         "caption": "Complex prompt structuring and self-correction demo"
       },
-      "<p><strong>Dictation assets placed in context.</strong> Capture screenshots, copy error messages or links, and reference files while dictating. OpenLess uses your words, capture timing, and context to place each asset right where you mentioned it inside the Agent input.</p>",
+      "<p><strong>Continuous input &amp; automatic asset insertion.</strong> Finished segments move to background processing while you immediately record the next follow-up; capture screenshots, copy errors or links, and reference files mid-dictation so OpenLess places each asset in context and outputs results in order.</p>",
       {
         "type": "video",
-        "src": "dictation-assets.mp4",
-        "poster": "dictation-assets-poster.jpg",
-        "caption": "Live asset collection placed automatically in context"
+        "src": "continuous-dictation-assets.mp4",
+        "poster": "continuous-dictation-assets-poster.jpg",
+        "caption": "Continuous input and automatic asset insertion demo"
       },
-      "<p><strong>Continuous input with ordered output.</strong> Finished segments move to background processing while you immediately record the next follow-up—results arrive in order without breaking your momentum.</p>",
-      {
-        "type": "video",
-        "src": "continuous-voice-input.mp4",
-        "poster": "continuous-voice-input-poster.jpg",
-        "caption": "Continuous dictation and ordered insertion demo"
-      },
-      "<p><strong>Per-app automatic style switching.</strong> Bind styles to apps or categories—natural in chat, formal in email, and structured with clear constraints inside AI Agents. Switch windows anytime; background results still return to your original cursor.</p>",
+      "<p><strong>Automatic style switching.</strong> Bind styles to apps or categories—natural in chat, formal in email, and structured with clear constraints inside AI Agents. Switch windows anytime; background results still return to your original cursor.</p>",
       {
         "type": "video",
         "src": "app-aware-voice-input.mp4",
         "poster": "app-aware-voice-input-poster.jpg",
         "caption": "App-aware style switching and cursor insertion demo"
+      },
+      "<p><strong>Make dictation more effortless.</strong> Streamlined interactions and everyday ergonomics reduce friction so speaking feels natural from start to finish.</p>",
+      {
+        "type": "video",
+        "src": "easier-dictation.mp4",
+        "poster": "easier-dictation-poster.jpg",
+        "caption": "Effortless dictation workflow demo"
+      },
+      "<p><strong>Hold on selected text to polish in place.</strong> Select existing text, hold the shortcut, and speak your edit—OpenLess refines or rewrites it directly in place without copy-pasting.</p>",
+      {
+        "type": "video",
+        "src": "shortcut-polish.mp4",
+        "poster": "shortcut-polish-poster.jpg",
+        "caption": "In-place text polishing and shortcut tutorial"
       }
     ]
   ]

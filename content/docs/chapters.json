@@ -237,31 +237,19 @@
   {
     "slug": "vision",
     "title": [
-      "愿景与接下来的功能",
-      "Vision & what’s next"
+      "视频示例",
+      "Video examples"
     ],
     "lead": [
-      "让表达回归自然，把协调的时间还给思考。",
-      "Make speaking feel natural again—and give back the time spent coordinating."
+      "通过实际录屏演示，了解 OpenLess 如何融入日常输入、自动切换风格与处理复杂任务。",
+      "See OpenLess in action—from continuous dictation and automatic style switching to in-place editing."
     ],
     "topics": [
       [
-        "product-vision",
-        "product-vision",
-        "我们的愿景",
-        "Our vision"
-      ],
-      [
         "voice-input-now",
         "voice-input-now",
-        "现已上线的核心能力",
-        "What’s available now"
-      ],
-      [
-        "product-whats-next",
-        "product-whats-next",
-        "接下来的功能",
-        "What’s next"
+        "核心功能演示",
+        "Core feature demos"
       ]
     ]
   },
