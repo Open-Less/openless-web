@@ -178,5 +178,17 @@
         "caption": "Continuous input and automatic asset insertion demo"
       }
     ]
+  ],
+  "coding-prompt-example": [
+    "<p><strong>口述示例：</strong>「结账页的按钮在手机会换行，哦平板也有。只改 CheckoutBar 的布局，别动 API。修完用 375 和 768 像素宽各跑一遍。」</p><p><strong>整理后示例：</strong></p><ul><li>问题：结账按钮在手机和平板宽度下换行。</li><li>范围：只改 CheckoutBar 布局；不改 API。</li><li>验收：在 375 px 和 768 px 分别检查按钮不换行。</li></ul><p>这是结构示例，不是跑过的 Agent 输出。发出前检查文件名、数字和约束，尤其是你中途改口的那一处。</p>",
+    "<p><strong>Example dictation:</strong> “The checkout button wraps on mobile—actually, tablet too. Only change the CheckoutBar layout, keep the API, and check it at 375 and 768 pixels.”</p><p><strong>Example structured prompt:</strong></p><ul><li>Issue: The checkout button wraps on mobile and tablet.</li><li>Scope: Change only CheckoutBar layout; keep the API unchanged.</li><li>Verify: The button does not wrap at either 375 or 768 px.</li></ul><p>This illustrates the structure, not a recorded Agent run. Review names, numbers, and constraints before sending, especially anything you corrected while speaking.</p>"
+  ],
+  "coding-prompt-setup": [
+    "<ol><li><a href=\"/zh/docs/installation/\">安装 macOS 或 Windows 版 OpenLess</a>，并<a href=\"/zh/docs/setup/\">配置语音识别与文字处理</a>。</li><li>把光标放在 Codex 或 Claude Code 的输入区，切换到适合整理任务的风格，按住你设置的快捷键开始说。</li><li>松开快捷键，检查整理后的文字再发送。如果当前窗口挡住直接录入，就从剪贴板粘贴。</li></ol><p>OpenLess 应用免费开源；第三方服务可能单独收费。</p>",
+    "<ol><li><a href=\"/en/docs/installation/\">Install OpenLess on macOS or Windows</a> and <a href=\"/en/docs/setup/\">set up recognition and text processing</a>.</li><li>Focus the prompt field in Codex or Claude Code, choose a task-oriented style, and hold your configured shortcut while speaking.</li><li>Release, review the result, then send it yourself. If the window blocks direct insertion, paste the result from your clipboard.</li></ol><p>OpenLess is free and open source; third-party services can charge separately.</p>"
+  ],
+  "coding-prompt-native-voice": [
+    "<p>只想在 Claude Code 听写时，可以先试官方的 <a href=\"https://code.claude.com/docs/zh-CN/commands\">/voice</a>。如果你在不同 Agent 之间切换，或希望先把口述按问题、范围和验收整理好，再用 OpenLess。它是独立的输入工具，不是 Codex 或 Claude Code 的插件。</p>",
+    "<p>If you just want dictation in Claude Code, try its built-in <a href=\"https://code.claude.com/docs/en/commands\">/voice</a> first. Use OpenLess when you switch among different agents or want to organize spoken context into a task before submitting it. It is a separate input tool, not a Codex or Claude Code plugin.</p>"
   ]
 }
