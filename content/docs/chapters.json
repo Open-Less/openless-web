@@ -2,12 +2,12 @@
   {
     "slug": "",
     "title": [
-      "认识 OpenLess",
-      "Meet OpenLess"
+      "认识 OpenLess：免费开源 AI 语音输入工具",
+      "Meet OpenLess: free, open-source AI voice input"
     ],
     "lead": [
-      "OpenLess 面向日常表达，也专为与 AI Agent 协作而生——把复杂口述直接整理成结构清晰、约束明确的任务。",
-      "Built for everyday expression and AI Agent collaboration—turn complex speech into structured, constraint-clear tasks."
+      "OpenLess 是免费开源的 AI 语音输入应用，面向日常表达，也专为与 AI Agent 协作而生——把复杂口述直接整理成结构清晰、约束明确的任务。",
+      "OpenLess is a free, open-source AI voice input app built for everyday expression and AI Agent collaboration—turn complex speech into structured, constraint-clear tasks."
     ],
     "topics": [
       [
@@ -37,8 +37,8 @@
       "Download & install"
     ],
     "lead": [
-      "按设备平台获取对应安装包与安装说明。测试版与需要自行签名的包均在下方明确标注。",
-      "Choose your platform for the matching installer and setup notes. Preview builds and self-signed packages are clearly marked."
+      "按设备平台获取 OpenLess 语音输入应用的对应安装包与安装说明。测试版与需要自行签名的包均在下方明确标注。",
+      "Choose your platform for the matching OpenLess voice input installer and setup notes. Preview builds and self-signed packages are clearly marked."
     ],
     "topics": [
       [
@@ -102,11 +102,11 @@
     "slug": "voice-input",
     "title": [
       "语音输入与润色",
-      "Dictation & editing"
+      "Voice input & editing"
     ],
     "lead": [
-      "无需提前打草稿。自然开口，OpenLess 自动去口癖、理改口，并按场景整理成得体书面文字或可执行任务。",
-      "Speak naturally without drafting first. OpenLess cleans up fillers and self-corrections, shaping speech into polished writing or actionable tasks."
+      "OpenLess 语音输入无需提前打草稿：自然开口，自动去口癖、理改口，并按场景整理成得体书面文字或可执行任务。",
+      "OpenLess voice input needs no drafting: speak naturally and it cleans up fillers and self-corrections, shaping speech into polished writing or actionable tasks."
     ],
     "topics": [
       [
@@ -198,8 +198,8 @@
       "Status & roadmap"
     ],
     "lead": [
-      "OpenLess 完全开源、应用免费，可自由组合语音识别与 AI 模型（含本地模型）。本页说明平台现状、能力差异与后续规划。",
-      "OpenLess is free and open source, with full control over cloud or local speech and AI models. See platform status, modes, and roadmap below."
+      "OpenLess 完全开源、应用免费，是一款可自由组合语音识别与 AI 模型（含本地模型）的 AI 语音输入应用。本页说明平台现状、能力差异与后续规划。",
+      "OpenLess is a free, open-source AI voice input app with full control over cloud or local speech and AI models. See platform status, modes, and roadmap below."
     ],
     "topics": [
       [
@@ -241,8 +241,8 @@
       "Video examples"
     ],
     "lead": [
-      "通过实际录屏演示，了解 OpenLess 如何融入日常输入、自动切换风格与处理复杂任务。",
-      "See OpenLess in action—from continuous dictation and automatic style switching to in-place editing."
+      "通过实际录屏演示，了解 OpenLess 语音输入如何融入日常输入、自动切换风格与处理复杂任务。",
+      "See OpenLess voice input in action—from continuous dictation and automatic style switching to in-place editing."
     ],
     "topics": [
       [

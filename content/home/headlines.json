@@ -1,7 +1,7 @@
 {
   "zh": [
     "借助 OpenLess",
-    "与 ",
+    "语音输入，与 ",
     [
       "Agent",
       "AI",
@@ -12,7 +12,7 @@
   ],
   "zh-hant": [
     "借助 OpenLess",
-    "與 ",
+    "語音輸入，與 ",
     [
       "Agent",
       "AI",
@@ -22,7 +22,7 @@
     "你想要的一切"
   ],
   "en": [
-    "",
+    "OpenLess voice input:",
     "Talk to ",
     [
       "Agent",
@@ -33,7 +33,7 @@
     " about anything"
   ],
   "ja": [
-    "OpenLess で",
+    "OpenLess の音声入力で",
     "",
     [
       "Agent",
@@ -44,7 +44,7 @@
     "、思いのままに"
   ],
   "ko": [
-    "OpenLess로",
+    "OpenLess 음성 입력으로",
     "",
     [
       "Agent와",
