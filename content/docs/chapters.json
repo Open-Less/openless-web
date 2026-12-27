@@ -130,6 +130,37 @@
     ]
   },
   {
+    "slug": "voice-prompts-for-coding-agents",
+    "title": [
+      "用语音给 Codex 和 Claude Code 写长 Prompt",
+      "Dictate long prompts for Codex and Claude Code"
+    ],
+    "lead": [
+      "不用一边想怎么修，一边打字排版。把背景、改口、边界和验收条件一起说出来，整理好再发给 Agent。",
+      "Talk through the bug, corrections, boundaries, and checks. OpenLess turns that into a structured prompt you can review before sending."
+    ],
+    "topics": [
+      [
+        "coding-prompt-example",
+        "coding-prompt-example",
+        "从口述到可执行任务",
+        "From speech to a task"
+      ],
+      [
+        "coding-prompt-setup",
+        "coding-prompt-setup",
+        "在 macOS 和 Windows 上使用",
+        "Set up on macOS and Windows"
+      ],
+      [
+        "coding-prompt-native-voice",
+        "coding-prompt-native-voice",
+        "和 Claude Code 自带的语音有什么区别？",
+        "How is this different from Claude Code voice?"
+      ]
+    ]
+  },
+  {
     "slug": "personalization",
     "title": [
       "风格包与个人词典",
